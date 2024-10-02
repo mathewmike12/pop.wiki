@@ -1,0 +1,1 @@
+Victoria, author of [Networthpop](https://networthpop.com/), delves into the biographies and net worths of entrepreneurs, actors, singers, and athletes.
